@@ -29,3 +29,6 @@ print("Hello World!");print("Hello Python!")
 
 #### 快速删除行
 `CTRL + Y`。在设置里面可以调整这个快捷键是删除行还是重做。
+
+Jupter notebook切换单元格
+`shift+enter`
